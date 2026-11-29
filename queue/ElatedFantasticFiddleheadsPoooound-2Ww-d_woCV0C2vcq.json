@@ -1,17 +1,17 @@
 {
- "id": "HonestEagerCougarKappaPride-uNz8OCQYT3U9KnlF",
+ "id": "ElatedFantasticFiddleheadsPoooound-2Ww-d_woCV0C2vcq",
  "streamer": "KaiCenat",
  "login": "kaicenat",
- "title": "kai dies moments after saying if you die you restart your momey",
- "views": 56,
- "created_at": "2026-11-27T03:10:00Z",
- "duration": 30,
- "clip_url": "https://www.twitch.tv/kaicenat/clip/HonestEagerCougarKappaPride-uNz8OCQYT3U9KnlF",
+ "title": "Kai Cenat Took a Nap in GTA 6 and Got Abducted by Aliens?! \ud83d\udc7d\ud83d\ude31",
+ "views": 41,
+ "created_at": "2026-11-28T14:02:31Z",
+ "duration": 35,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/ElatedFantasticFiddleheadsPoooound-2Ww-d_woCV0C2vcq",
  "platform": "twitch",
  "credit": "twitch.tv/kaicenat",
- "layout": "full",
- "transcript": "I don't want that shit!",
- "score": 0.9,
+ "layout": "cam",
+ "transcript": "Wait, what? No, not right now. No What I'm a cutting you where am I? Oh Perfect. Oh my gosh. That's perfect",
+ "score": 0.7,
  "campaign": {
   "id": "clippedshipped-kai-gta6",
   "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
@@ -24,20 +24,20 @@
   "ends": "when the marathon ends"
  },
  "genes": {
-  "max_len": 45,
-  "trim": "none",
-  "cap_size": 96,
+  "max_len": 30,
+  "trim": "smart",
+  "cap_size": 84,
   "cap_pos": "mid",
-  "hook_style": "stakes",
-  "hook_case": "title"
+  "hook_style": "streamer",
+  "hook_case": "upper"
  },
- "kept": 30.02,
- "action": 0.501,
+ "kept": 28.75,
+ "action": 0.706,
  "action_parts": {
-  "audio": 0.5,
-  "motion": 1.0,
-  "talk": 0.14,
+  "audio": 0.96,
+  "motion": 0.64,
+  "talk": 0.46,
   "bonus": 0
  },
- "queued_at": "2026-11-28T07:45:49Z"
+ "queued_at": "2026-11-29T16:56:18Z"
 }

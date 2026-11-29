@@ -1,0 +1,43 @@
+{
+ "id": "KathishAbrasiveStorkCharlieBitMe-Zr2S7TGExWlNJ5_S",
+ "streamer": "yourragegaming",
+ "login": "yourragegaming",
+ "title": "iii",
+ "views": 48,
+ "created_at": "2026-11-28T13:34:41Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/yourragegaming/clip/KathishAbrasiveStorkCharlieBitMe-Zr2S7TGExWlNJ5_S",
+ "platform": "twitch",
+ "credit": "twitch.tv/yourragegaming",
+ "layout": "cam",
+ "transcript": "No, it's chips that are so regular right now, but it's good because he can watch them while I go to the temp agency. Wow, is everything okay? Do you need money? No, no, no, no, we're fine. The supervisor says it's just until orders pick up next quarter, then there'll be too many chips. And Sergio, I'm not being. Okay, what if...",
+ "score": 0.8,
+ "campaign": {
+  "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
+  "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
+  "mention": "YourRAGE",
+  "hashtag": "#yourrage",
+  "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+  "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
+  "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
+  "ends": "when the pool ends"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.538,
+ "action_parts": {
+  "audio": 0.26,
+  "motion": 1.0,
+  "talk": 0.52,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-29T16:56:18Z"
+}

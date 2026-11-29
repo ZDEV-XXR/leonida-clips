@@ -1,17 +1,17 @@
 {
- "id": "SlickIcyEmuDoggo-ZrOBFtowOA2MUADr",
+ "id": "LitigiousColorfulZucchiniCorgiDerp-ei7EEZ7eWsSialLk",
  "streamer": "darealboeshi",
  "login": "darealboeshi",
- "title": "funny NPC moment",
- "views": 36,
- "created_at": "2026-11-26T22:31:38Z",
- "duration": 30,
- "clip_url": "https://www.twitch.tv/darealboeshi/clip/SlickIcyEmuDoggo-ZrOBFtowOA2MUADr",
+ "title": "Sigma",
+ "views": 53,
+ "created_at": "2026-11-28T10:59:00Z",
+ "duration": 16,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/LitigiousColorfulZucchiniCorgiDerp-ei7EEZ7eWsSialLk",
  "platform": "twitch",
  "credit": "twitch.tv/darealboeshi",
  "layout": "cam",
- "transcript": "I",
- "score": 1.0,
+ "transcript": "I'm gonna recreate this really good, I'm gonna recreate this. You guys see that? I just want to one.",
+ "score": 0.7,
  "campaign": {
   "id": "cliplaunch-boeshi-gta6",
   "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
@@ -24,20 +24,20 @@
   "ends": "when budget runs out"
  },
  "genes": {
-  "max_len": 45,
-  "trim": "none",
+  "max_len": 60,
+  "trim": "smart",
   "cap_size": 96,
   "cap_pos": "low",
-  "hook_style": "question",
+  "hook_style": "reaction",
   "hook_case": "upper"
  },
- "kept": 30.0,
- "action": 0.732,
+ "kept": 16.05,
+ "action": 0.48,
  "action_parts": {
-  "audio": 0.95,
-  "motion": 1.0,
-  "talk": 0.0,
-  "bonus": 0.1
+  "audio": 1.0,
+  "motion": 0.1,
+  "talk": 0.16,
+  "bonus": 0
  },
- "queued_at": "2026-11-28T07:45:49Z"
+ "queued_at": "2026-11-29T16:56:18Z"
 }

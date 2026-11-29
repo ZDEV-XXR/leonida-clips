@@ -1,17 +1,17 @@
 {
- "id": "BeautifulAbnegateFlamingoOSfrog-ggJ6p_lnsEXqHsWZ",
+ "id": "BlindingWonderfulTortoiseWow-FGRG3G1MWU4JBrEf",
  "streamer": "KaiCenat",
  "login": "kaicenat",
- "title": "nightmares in gta 6 part 2",
- "views": 45,
- "created_at": "2026-11-27T05:06:30Z",
- "duration": 58,
- "clip_url": "https://www.twitch.tv/kaicenat/clip/BeautifulAbnegateFlamingoOSfrog-ggJ6p_lnsEXqHsWZ",
+ "title": "Kai in bar fight on GTAVI",
+ "views": 35,
+ "created_at": "2026-11-28T14:32:09Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/BlindingWonderfulTortoiseWow-FGRG3G1MWU4JBrEf",
  "platform": "twitch",
  "credit": "twitch.tv/kaicenat",
  "layout": "cam",
- "transcript": "It's me right now, bro. I know why. What the hell? There's no way. What is going on? What is happening?",
- "score": 0.8,
+ "transcript": "By the farthest nigga See you'd be see okay Have fun. I'm never gonna move for my girlfriend. You crazy as fuck, bro crazy as fuck, bro. Come in. Let's see what you go Come in",
+ "score": 0.7,
  "campaign": {
   "id": "clippedshipped-kai-gta6",
   "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
@@ -24,20 +24,20 @@
   "ends": "when the marathon ends"
  },
  "genes": {
-  "max_len": 45,
-  "trim": "none",
-  "cap_size": 72,
-  "cap_pos": "mid",
-  "hook_style": "stakes",
-  "hook_case": "title"
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "upper"
  },
- "kept": 45.0,
- "action": 0.777,
+ "kept": 20.0,
+ "action": 0.533,
  "action_parts": {
-  "audio": 0.75,
-  "motion": 0.99,
-  "talk": 0.66,
+  "audio": 0.19,
+  "motion": 0.65,
+  "talk": 0.84,
   "bonus": 0
  },
- "queued_at": "2026-11-28T07:45:49Z"
+ "queued_at": "2026-11-29T16:56:18Z"
 }
