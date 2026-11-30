@@ -1,0 +1,43 @@
+{
+ "id": "DeafAlluringSnoodStoneLightning-9vrNdOTLi613O_Wv",
+ "streamer": "KaiCenat",
+ "login": "kaicenat",
+ "title": "KAI DIED BRO",
+ "views": 29,
+ "created_at": "2026-11-29T06:10:05Z",
+ "duration": 53.1,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/DeafAlluringSnoodStoneLightning-9vrNdOTLi613O_Wv",
+ "platform": "twitch",
+ "credit": "twitch.tv/kaicenat",
+ "layout": "cam",
+ "transcript": "No, oh my gosh I'm that money, huh? If I stashed it would have been a good I stashed it would I have been good But what I was hella fucking money. Yeah, I fucking I Even have no honor",
+ "score": 1.2,
+ "campaign": {
+  "id": "clippedshipped-kai-gta6",
+  "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
+  "mention": "Kai Cenat",
+  "hashtag": "#KaiCenat",
+  "rules": "Kai Cenat must be the primary focus in the actual edit; caption or overlay must name Kai Cenat; #KaiCenat required; never negative or hate-farm; no logos; no reposts/collab posts; marathon footage from Nov 18 on",
+  "submit_at": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "pay": "pool $10K split by views; each clip needs 1K views; needs 750K total views",
+  "cta": "Watch Kai Cenat live: twitch.tv/kaicenat",
+  "ends": "when the marathon ends"
+ },
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "streamer",
+  "hook_case": "upper"
+ },
+ "kept": 53.1,
+ "action": 0.67,
+ "action_parts": {
+  "audio": 0.61,
+  "motion": 1.0,
+  "talk": 0.22,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-11-30T00:11:35Z"
+}

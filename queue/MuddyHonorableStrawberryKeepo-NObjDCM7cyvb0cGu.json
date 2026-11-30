@@ -1,0 +1,33 @@
+{
+ "id": "MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "mission mandy - bravo 6 we are in",
+ "views": 414,
+ "created_at": "2026-11-29T22:09:01Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "Oh!",
+ "score": 63.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.668,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.89,
+  "talk": 0.13,
+  "bonus": 0
+ },
+ "queued_at": "2026-11-30T00:11:35Z"
+}
