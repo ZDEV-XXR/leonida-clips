@@ -1,0 +1,44 @@
+{
+ "id": "FlirtyRelievedEndiveM4xHeh-ruK_nERQpqJtAz7e",
+ "streamer": "Lacy",
+ "login": "lacy",
+ "title": "lacy",
+ "views": 35,
+ "created_at": "2026-12-01T07:24:05Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/lacy/clip/FlirtyRelievedEndiveM4xHeh-ruK_nERQpqJtAz7e",
+ "platform": "twitch",
+ "credit": "twitch.tv/lacy",
+ "layout": "cam",
+ "transcript": "Bill Favore, please! You must understand, this is our only chance to get out of the city! Katzen Labor and Matiam will miss it unless I help? Alright, fuck it. You don't deserve this.",
+ "score": 0.6,
+ "campaign": {
+  "id": "reach-lacy-gta",
+  "name": "$12,500 LACY GTA VI Marathon Pool (Reach)",
+  "mention": "LACY",
+  "hashtag": "#LACY",
+  "rules": "Lacy must be the main focus; caption/overlay must say LACY; caption must have #LACY; no logos; never negative about Lacy; English audience; submit link within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/a5c63fad-cd53-4b81-9305-4a2d1696872a?group=1",
+  "min_total_views": 750000,
+  "ends": "when the marathon ends",
+  "cta": "Watch LACY live: twitch.tv/lacy",
+  "pay": "pool $12.5K split by views, needs 750K total views"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.533,
+ "action_parts": {
+  "audio": 0.33,
+  "motion": 0.78,
+  "talk": 0.59,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-02T10:58:48Z"
+}

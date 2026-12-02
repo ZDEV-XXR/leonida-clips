@@ -1,0 +1,33 @@
+{
+ "id": "JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8",
+ "streamer": "Jynxzi",
+ "login": "jynxzi",
+ "title": "Jynxzi reacts to THAT mandy scene",
+ "views": 420,
+ "created_at": "2026-12-01T08:58:04Z",
+ "duration": 59,
+ "clip_url": "https://www.twitch.tv/jynxzi/clip/JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8",
+ "platform": "twitch",
+ "credit": "twitch.tv/jynxzi",
+ "layout": "cam",
+ "transcript": "Oh my god, um, no, like what this will find out crazy, but you can learn from a little scrolling on Everything about a person find your clothes on and you want to know like what kind of music they listen to or who they used to",
+ "score": 10.1,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title"
+ },
+ "kept": 30.0,
+ "action": 0.656,
+ "action_parts": {
+  "audio": 0.77,
+  "motion": 0.43,
+  "talk": 0.69,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-02T10:58:48Z"
+}

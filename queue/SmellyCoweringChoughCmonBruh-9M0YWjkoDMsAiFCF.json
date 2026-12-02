@@ -1,0 +1,43 @@
+{
+ "id": "SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Tf",
+ "views": 59,
+ "created_at": "2026-12-01T10:01:07Z",
+ "duration": 55,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "Come on. Get him. I didn't get him. Why didn't it? Why didn't it? Oh, it's over. It's over. Okay, I can't get him. I can't get him. Come on. Okay, we got to save. We got to save, bro. We got to save, bro. Why did he shoot? Why did he go for him? What? No, he's gone so far.",
+ "score": 1.1,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 23.0,
+ "action": 0.67,
+ "action_parts": {
+  "audio": 0.67,
+  "motion": 0.28,
+  "talk": 0.95,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-02T10:58:48Z"
+}

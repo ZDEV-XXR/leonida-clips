@@ -1,0 +1,43 @@
+{
+ "id": "PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "poor lucia bro :sob",
+ "views": 38,
+ "created_at": "2026-12-01T11:02:03Z",
+ "duration": 59.7,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "How do they know? How do they know? How do they know? How do they know? How do they know? I literally switched the car. What are you talking about? Oh, this is so annoying. Never got to get out of the room. How do they know? How do they know? How do they know? Well, I've been to my account, but again, Singapore.",
+ "score": 0.9,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "upper"
+ },
+ "kept": 30.0,
+ "action": 0.792,
+ "action_parts": {
+  "audio": 0.75,
+  "motion": 1.0,
+  "talk": 0.4,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-02T10:58:48Z"
+}

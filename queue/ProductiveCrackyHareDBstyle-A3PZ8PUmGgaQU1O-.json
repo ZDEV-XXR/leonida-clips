@@ -1,0 +1,33 @@
+{
+ "id": "ProductiveCrackyHareDBstyle-A3PZ8PUmGgaQU1O-",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "ohne-ai-or-real",
+ "views": 585,
+ "created_at": "2026-12-01T13:53:14Z",
+ "duration": 33.1,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/ProductiveCrackyHareDBstyle-A3PZ8PUmGgaQU1O-",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "What is this person real or a I? How do you know? It looks too perfect We haven't been in a bit on a mongla. We haven't been in a bit on a mongla Wow Got the lamp. Oh, it's always by my side bro ready and cocked. You already know because if someone intrudes my house But I have to be ready you feel me confabsia slappa alert. We have confirmed lapa",
+ "score": 15.0,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 27.25,
+ "action": 0.599,
+ "action_parts": {
+  "audio": 0.62,
+  "motion": 0.57,
+  "talk": 0.6,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-02T10:58:48Z"
+}
