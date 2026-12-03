@@ -1,0 +1,43 @@
+{
+ "id": "BlazingFilthyTermiteBrokeBack-KQLEJ4MiFRg4S84h",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Streaming GTA 6 (gone wrong)",
+ "views": 45,
+ "created_at": "2026-12-02T07:16:28Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/BlazingFilthyTermiteBrokeBack-KQLEJ4MiFRg4S84h",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "What's up? What a what a what a good response Vicky. Hey, how you get your friggy to know what to be seen? Of course, he's that bitch somewhere frick him good written surprise me. They didn't make you manager frick glad God you're doing good um Cal First mention I find was the moon from another day. What is this? Thanks for these? I don't know what this is Dude You know what I ran with the bits love you twin you got high bus you know I didn't just like this weird thing with identity going on So I'm gonna need you to come to the link me at the club for real the girls to mad at me about the other night Okay lick back Let me say lick",
+ "score": 0.6,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper"
+ },
+ "kept": 48.0,
+ "action": 0.606,
+ "action_parts": {
+  "audio": 0.57,
+  "motion": 0.16,
+  "talk": 0.97,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-03T15:03:30Z"
+}

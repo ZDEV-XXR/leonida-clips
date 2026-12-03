@@ -1,0 +1,43 @@
+{
+ "id": "FancySuaveNightingaleWholeWheat-pOv4_cTb0SZlixhW",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Boeshi's GTA 6 Drive Turns Into a Rollover",
+ "views": 39,
+ "created_at": "2026-12-02T10:02:38Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/FancySuaveNightingaleWholeWheat-pOv4_cTb0SZlixhW",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "cam",
+ "transcript": "Where close is the car? Where is he? Oh, there you go. I've never driven this more, or passed. Oh, okay, yeah, it's over.",
+ "score": 0.8,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.642,
+ "action_parts": {
+  "audio": 0.9,
+  "motion": 0.91,
+  "talk": 0.16,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-03T15:03:30Z"
+}

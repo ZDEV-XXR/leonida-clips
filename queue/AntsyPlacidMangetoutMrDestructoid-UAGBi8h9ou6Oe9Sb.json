@@ -1,0 +1,33 @@
+{
+ "id": "AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "POOL SHARK HASAN",
+ "views": 874,
+ "created_at": "2026-12-03T02:09:55Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/AntsyPlacidMangetoutMrDestructoid-UAGBi8h9ou6Oe9Sb",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "You are lucky, 9 times out of 10, fucked. So what's up with this phone call? Relax, I am the one who is making the phone call. What the fuck are we doing this for? Let's see how Jason is doing first. What is that? What is this? Security camera?",
+ "score": 36.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "upper"
+ },
+ "kept": 30.02,
+ "action": 0.681,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.14,
+  "talk": 0.7,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-03T15:03:30Z"
+}

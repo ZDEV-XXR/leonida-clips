@@ -1,0 +1,33 @@
+{
+ "id": "ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "OhnePixel's thoughts on GTA 6 after completing it in 110 hours",
+ "views": 1899,
+ "created_at": "2026-12-02T21:10:47Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/ColorfulAliveCroissantSoonerLater-8Ub3YH006J6HQH5M",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "All the side missions Sometimes you didn't get a reward for them. Sometimes you got like a what a boost that you get to get through your that You get to go with through your whole run absolutely awesome, bro. I love that. You always had a little reward. Sometimes not But you always went in and there were always cinema cinema",
+ "score": 68.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.432,
+ "action_parts": {
+  "audio": 0.17,
+  "motion": 0.39,
+  "talk": 0.76,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-03T15:03:30Z"
+}
