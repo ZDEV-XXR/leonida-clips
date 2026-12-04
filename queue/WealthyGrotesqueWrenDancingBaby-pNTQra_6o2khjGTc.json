@@ -1,0 +1,33 @@
+{
+ "id": "WealthyGrotesqueWrenDancingBaby-pNTQra_6o2khjGTc",
+ "streamer": "shroud",
+ "login": "shroud",
+ "title": "least they had helmets",
+ "views": 176,
+ "created_at": "2026-12-03T20:54:02Z",
+ "duration": 14.7,
+ "clip_url": "https://www.twitch.tv/shroud/clip/WealthyGrotesqueWrenDancingBaby-pNTQra_6o2khjGTc",
+ "platform": "twitch",
+ "credit": "twitch.tv/shroud",
+ "layout": "cam",
+ "transcript": "Oh! No! I'm so sorry guys.",
+ "score": 3.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "upper"
+ },
+ "kept": 14.72,
+ "action": 0.491,
+ "action_parts": {
+  "audio": 0.64,
+  "motion": 0.53,
+  "talk": 0.29,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-04T19:02:57Z"
+}

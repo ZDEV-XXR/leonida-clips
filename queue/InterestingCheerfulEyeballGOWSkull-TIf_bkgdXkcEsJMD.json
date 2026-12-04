@@ -1,0 +1,33 @@
+{
+ "id": "InterestingCheerfulEyeballGOWSkull-TIf_bkgdXkcEsJMD",
+ "streamer": "shroud",
+ "login": "shroud",
+ "title": "HUH?",
+ "views": 69,
+ "created_at": "2026-12-03T22:06:20Z",
+ "duration": 18.1,
+ "clip_url": "https://www.twitch.tv/shroud/clip/InterestingCheerfulEyeballGOWSkull-TIf_bkgdXkcEsJMD",
+ "platform": "twitch",
+ "credit": "twitch.tv/shroud",
+ "layout": "cam",
+ "transcript": "I really wanted to clap that dude, but whenever I guess I can't rock star Not woke enough. All right. Let's go get this plane",
+ "score": 1.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 15.25,
+ "action": 0.811,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.46,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-04T19:02:57Z"
+}
