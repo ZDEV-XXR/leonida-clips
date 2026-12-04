@@ -1,17 +1,17 @@
 {
- "id": "SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
+ "id": "LittleAttractiveZebraMau5-selVswGI2_3yY_zM",
  "streamer": "darealboeshi",
  "login": "darealboeshi",
- "title": "Tf",
- "views": 59,
- "created_at": "2026-12-01T10:01:07Z",
- "duration": 55,
- "clip_url": "https://www.twitch.tv/darealboeshi/clip/SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
+ "title": "Bro acts like a boat driver \ud83e\udd23\ud83e\udd23",
+ "views": 28,
+ "created_at": "2026-12-03T10:07:57Z",
+ "duration": 56,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/LittleAttractiveZebraMau5-selVswGI2_3yY_zM",
  "platform": "twitch",
  "credit": "twitch.tv/darealboeshi",
  "layout": "cam",
- "transcript": "Come on. Get him. I didn't get him. Why didn't it? Why didn't it? Oh, it's over. It's over. Okay, I can't get him. I can't get him. Come on. Okay, we got to save. We got to save, bro. We got to save, bro. Why did he shoot? Why did he go for him? What? No, he's gone so far.",
- "score": 1.1,
+ "transcript": "Take them right. Sorry bird All right, let's go So cool, I'm so freaking cool shooting. Yeah, hell yeah Got him got him",
+ "score": 0.9,
  "campaign": {
   "id": "cliplaunch-boeshi-gta6",
   "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
@@ -24,20 +24,20 @@
   "ends": "when budget runs out"
  },
  "genes": {
-  "max_len": 20,
-  "trim": "smart",
-  "cap_size": 96,
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 84,
   "cap_pos": "mid",
-  "hook_style": "reaction",
+  "hook_style": "question",
   "hook_case": "title"
  },
- "kept": 23.0,
- "action": 0.67,
+ "kept": 30.0,
+ "action": 0.828,
  "action_parts": {
-  "audio": 0.67,
-  "motion": 0.28,
-  "talk": 0.95,
-  "bonus": 0
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.22,
+  "bonus": 0.1
  },
- "queued_at": "2026-12-02T10:58:48Z"
+ "queued_at": "2026-12-04T08:57:08Z"
 }
