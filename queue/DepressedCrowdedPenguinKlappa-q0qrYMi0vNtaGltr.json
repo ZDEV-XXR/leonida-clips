@@ -1,17 +1,17 @@
 {
- "id": "ElatedApatheticThymeKappaClaus-3-fXpjzpbweWxldX",
+ "id": "DepressedCrowdedPenguinKlappa-q0qrYMi0vNtaGltr",
  "streamer": "KaiCenat",
  "login": "kaicenat",
- "title": "sigma 2",
- "views": 38,
- "created_at": "2026-12-02T16:45:40Z",
- "duration": 41,
- "clip_url": "https://www.twitch.tv/kaicenat/clip/ElatedApatheticThymeKappaClaus-3-fXpjzpbweWxldX",
+ "title": "kai and lucia jet sking with friends",
+ "views": 35,
+ "created_at": "2026-12-04T13:49:35Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/DepressedCrowdedPenguinKlappa-q0qrYMi0vNtaGltr",
  "platform": "twitch",
  "credit": "twitch.tv/kaicenat",
- "layout": "cam",
- "transcript": "BITCH Let's fucking go Yo bro, why are you touching me? Why are you touching me? Whoa I'm leaving Okay Just Let me go At least at an officer Holy shit No Nobody call cops Nobody call cops",
- "score": 0.8,
+ "layout": "full",
+ "transcript": "Walking low we got this",
+ "score": 1.4,
  "campaign": {
   "id": "clippedshipped-kai-gta6",
   "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
@@ -24,20 +24,20 @@
   "ends": "when the marathon ends"
  },
  "genes": {
-  "max_len": 60,
+  "max_len": 30,
   "trim": "none",
-  "cap_size": 96,
+  "cap_size": 84,
   "cap_pos": "mid",
   "hook_style": "reaction",
-  "hook_case": "title"
+  "hook_case": "upper"
  },
- "kept": 41.0,
- "action": 0.656,
+ "kept": 30.02,
+ "action": 0.303,
  "action_parts": {
-  "audio": 0.38,
+  "audio": 0.11,
   "motion": 1.0,
-  "talk": 0.72,
+  "talk": 0.02,
   "bonus": 0
  },
- "queued_at": "2026-12-03T15:03:30Z"
+ "queued_at": "2026-12-05T02:27:43Z"
 }

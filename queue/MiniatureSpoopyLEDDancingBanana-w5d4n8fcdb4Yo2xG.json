@@ -1,0 +1,44 @@
+{
+ "id": "MiniatureSpoopyLEDDancingBanana-w5d4n8fcdb4Yo2xG",
+ "streamer": "Lacy",
+ "login": "lacy",
+ "title": "gng",
+ "views": 54,
+ "created_at": "2026-12-04T01:07:34Z",
+ "duration": 34.8,
+ "clip_url": "https://www.twitch.tv/lacy/clip/MiniatureSpoopyLEDDancingBanana-w5d4n8fcdb4Yo2xG",
+ "platform": "twitch",
+ "credit": "twitch.tv/lacy",
+ "layout": "full",
+ "transcript": "If you want it, they're pulling you. No! No! No! How do I get out of here, though? What does this end? Okay, yeah. I don't know. You know, it goes to food. You just have to go upstairs to start commissions. I know. It's gonna be amazing.",
+ "score": 1.0,
+ "campaign": {
+  "id": "reach-lacy-gta",
+  "name": "$12,500 LACY GTA VI Marathon Pool (Reach)",
+  "mention": "LACY",
+  "hashtag": "#LACY",
+  "rules": "Lacy must be the main focus; caption/overlay must say LACY; caption must have #LACY; no logos; never negative about Lacy; English audience; submit link within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/a5c63fad-cd53-4b81-9305-4a2d1696872a?group=1",
+  "min_total_views": 750000,
+  "ends": "when the marathon ends",
+  "cta": "Watch LACY live: twitch.tv/lacy",
+  "pay": "pool $12.5K split by views, needs 750K total views"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.535,
+ "action_parts": {
+  "audio": 0.31,
+  "motion": 0.53,
+  "talk": 0.8,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-05T02:27:43Z"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "BloodyCogentClintCharlieBitMe-nDFmCex0aNALQO8K",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "Ohne's Best GTA crash",
+ "views": 75,
+ "created_at": "2026-12-03T20:56:18Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/BloodyCogentClintCharlieBitMe-nDFmCex0aNALQO8K",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "Clip farm. Oh my clip farming growth. That should make no sense. What the fuck do you mean clip farm?",
+ "score": 1.1,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.657,
+ "action_parts": {
+  "audio": 0.55,
+  "motion": 1.0,
+  "talk": 0.25,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-05T02:27:43Z"
+}

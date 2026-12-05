@@ -1,17 +1,17 @@
 {
- "id": "ThirstySuaveAlfalfaYee-33ptZqAuNMD7T7QW",
+ "id": "SourRelatedDootHeyGirl-kFKtu3vGiS0g-Vsu",
  "streamer": "darealboeshi",
  "login": "darealboeshi",
- "title": "Boeshi got killed by a Dog \ud83e\udd23",
- "views": 73,
- "created_at": "2026-12-02T08:47:16Z",
- "duration": 38.2,
- "clip_url": "https://www.twitch.tv/darealboeshi/clip/ThirstySuaveAlfalfaYee-33ptZqAuNMD7T7QW",
+ "title": "car on fire",
+ "views": 36,
+ "created_at": "2026-12-04T06:35:19Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/SourRelatedDootHeyGirl-kFKtu3vGiS0g-Vsu",
  "platform": "twitch",
  "credit": "twitch.tv/darealboeshi",
  "layout": "cam",
- "transcript": "No, no, don't break, break! Ahh! You were so far. Just go away. Break. There's no way. Yeah, there's no way. Oh, there's a frickin' dog! Okay, yeah. Yeah, I need to get, I need to eat. That's the first thing in this. Yo, you're Brian Pc tomorrow. Go there, Chris, no, W!",
- "score": 1.1,
+ "transcript": "Come on, let's destroy it. Let's destroy it. All right, c'mon C'mon C'mon C'mon C'mon C'mon C'mon I'm almost there Full tank. I mean full -part full ambulance Is it not lit enough? Isn't that enough? C'mon, we did the whole thing What the hell? Well, why did you do that? I don't why do you're the freaking birds in this game just killing themselves Pro Why did why did that happen? Shoot the gas can. All right night with night",
+ "score": 0.9,
  "campaign": {
   "id": "cliplaunch-boeshi-gta6",
   "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
@@ -24,20 +24,20 @@
   "ends": "when budget runs out"
  },
  "genes": {
-  "max_len": 45,
+  "max_len": 60,
   "trim": "smart",
-  "cap_size": 96,
+  "cap_size": 84,
   "cap_pos": "mid",
-  "hook_style": "stakes",
+  "hook_style": "question",
   "hook_case": "title"
  },
- "kept": 30.0,
- "action": 0.942,
+ "kept": 60.0,
+ "action": 0.923,
  "action_parts": {
   "audio": 1.0,
   "motion": 1.0,
-  "talk": 0.84,
+  "talk": 0.78,
   "bonus": 0
  },
- "queued_at": "2026-12-03T15:03:30Z"
+ "queued_at": "2026-12-05T02:27:43Z"
 }
