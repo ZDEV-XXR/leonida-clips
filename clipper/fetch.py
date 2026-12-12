@@ -19,14 +19,22 @@ MIN_ACTION = float(os.environ.get('MIN_ACTION', '0.35'))   # clips scoring below
 AUTO_MAX = int(os.environ.get('AUTO_MAX', '25'))      # cap on the streamer list when trend radar adds people
 BAD_TITLE = re.compile(r'spoil|ending|final mission|last mission|credits|finale|beat the game|leak|strip|horny|lap ?dance|private dance|nsfw|naked|nude|thirst|rizz|hooker|prostitut|sexy|boob|twerk', re.I)
 
-
 def load(p, default):
-    return json.load(open(p)) if os.path.exists(p) else default
+    if not os.path.exists(p):
+        return default
+    try:
+        with open(p) as f:
+            return json.load(f)
+    except (json.JSONDecodeError, OSError) as e:
+        print('corrupt json, ignoring %s: %s' % (p, e))
+        return default
 
 
 def save(p, obj):
-    json.dump(obj, open(p, 'w'), indent=1)
-
+    tmp = p + '.tmp'
+    with open(tmp, 'w') as f:
+        json.dump(obj, f, indent=1)
+    os.replace(tmp, p)      # atomic: a cancelled run can't leave a half-written file
 
 class Twitch:
     def __init__(self):
