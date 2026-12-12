@@ -6,6 +6,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import render, learn
 
+for d in ('queue', 'out', 'state'):
+    os.makedirs(d, exist_ok=True)
+    
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 GAME = os.environ.get('GAME_NAME', 'Grand Theft Auto VI')
