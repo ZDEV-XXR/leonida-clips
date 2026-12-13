@@ -1,0 +1,33 @@
+{
+ "id": "BadBoredUdonHassaanChop-aLDD_-93yCaFceFI",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "GATOR",
+ "views": 30,
+ "created_at": "2026-12-12T16:25:16Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/BadBoredUdonHassaanChop-aLDD_-93yCaFceFI",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "cam",
+ "transcript": "Yo, elder with the farm with your legs. We'll see that I got it. Ma. There's no street trunks your papa gave you thanks, Ma. Thanks That thing got a brain eating on me, but in it No",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 28.25,
+ "action": 0.604,
+ "action_parts": {
+  "audio": 0.62,
+  "motion": 1.0,
+  "talk": 0.3,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-13T23:46:18Z"
+}
