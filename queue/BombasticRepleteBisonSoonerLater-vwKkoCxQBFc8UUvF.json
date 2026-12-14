@@ -1,0 +1,33 @@
+{
+ "id": "BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "LMAO HTE MASTERBAITEER",
+ "views": 33,
+ "created_at": "2026-12-13T10:13:26Z",
+ "duration": 12.6,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/BombasticRepleteBisonSoonerLater-vwKkoCxQBFc8UUvF",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "cam",
+ "transcript": "We don't have time to shower when the middle of a mission. This is only actually. So, just a heads up. He calls himself the master figure. All right, let's do this.",
+ "score": 0.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper"
+ },
+ "kept": 12.59,
+ "action": 0.526,
+ "action_parts": {
+  "audio": 0.25,
+  "motion": 0.84,
+  "talk": 0.34,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-14T14:00:15Z"
+}

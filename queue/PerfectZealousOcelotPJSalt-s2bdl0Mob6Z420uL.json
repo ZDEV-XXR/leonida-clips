@@ -1,0 +1,43 @@
+{
+ "id": "PerfectZealousOcelotPJSalt-s2bdl0Mob6Z420uL",
+ "streamer": "darealboeshi",
+ "login": "darealboeshi",
+ "title": "Back to being a resident of evil",
+ "views": 30,
+ "created_at": "2026-12-13T04:50:41Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/darealboeshi/clip/PerfectZealousOcelotPJSalt-s2bdl0Mob6Z420uL",
+ "platform": "twitch",
+ "credit": "twitch.tv/darealboeshi",
+ "layout": "full",
+ "transcript": "That's gonna be the most envious thing I've ever heard in my chat. Holy plastic surgery is the most envious thing I've ever heard in my chat. Where do I see where do you see plastic surgery? Tell me what I got. I want you to tell me what procedures I got if I got plastic surgery. Tell me tell me what procedures I got What did I get? What did I get? Tell me what plastic surgery I got. Well, you guys all saying mom sucks thing mom No, boss. You did not. Thank you. Yes. You look perfect. Thank you No, it's makeup. I don't got no",
+ "score": 0.4,
+ "campaign": {
+  "id": "cliplaunch-boeshi-gta6",
+  "name": "Boeshi GTA 6 Clipping (ClipLaunch) $1/1K",
+  "mention": "Boeshi",
+  "hashtag": "#Boeshi",
+  "rules": "Must show the streamer playing GTA 6 as the main focus; accurate caption, no clickbait; push viewers to the streamer's Twitch; no reuploads of other clippers' edits; never post near-identical clips more than 5 times; no botting",
+  "submit_at": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+  "pay": "cpm $1.00/1K, max $300/clip",
+  "cta": "Follow Boeshi live: twitch.tv/darealboeshi",
+  "ends": "when budget runs out"
+ },
+ "genes": {
+  "max_len": 30,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "low",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 30.0,
+ "action": 0.659,
+ "action_parts": {
+  "audio": 0.37,
+  "motion": 0.64,
+  "talk": 1.0,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-14T14:00:15Z"
+}

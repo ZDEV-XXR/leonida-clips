@@ -1,0 +1,33 @@
+{
+ "id": "LaconicSavageTruffleHotPokket-yJwdiCA40W4YO2S9",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "oh my",
+ "views": 36,
+ "created_at": "2026-12-13T09:42:59Z",
+ "duration": 10.4,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/LaconicSavageTruffleHotPokket-yJwdiCA40W4YO2S9",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "cam",
+ "transcript": "You're gonna call me the fan!",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 10.47,
+ "action": 0.435,
+ "action_parts": {
+  "audio": 0.29,
+  "motion": 1.0,
+  "talk": 0.2,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-14T14:00:15Z"
+}
