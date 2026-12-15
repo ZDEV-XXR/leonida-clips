@@ -1,0 +1,33 @@
+{
+ "id": "ToughConsideratePistachioBrokeBack-SsOdNL8OelcjGUMn",
+ "streamer": "TheBurntPeanut",
+ "login": "theburntpeanut",
+ "title": "-1000 ayra",
+ "views": 37,
+ "created_at": "2026-12-14T04:23:14Z",
+ "duration": 21.8,
+ "clip_url": "https://www.twitch.tv/theburntpeanut/clip/ToughConsideratePistachioBrokeBack-SsOdNL8OelcjGUMn",
+ "platform": "twitch",
+ "credit": "twitch.tv/theburntpeanut",
+ "layout": "cam",
+ "transcript": "Yeah, put this in your selfie bitch Okay, I just lost all my aura. I just lost all my aura. Oh my god. I lost all my aura. Oh my god I lost all my aura. Holy shit. No aura. Don't even look at me. I'm not even looking at the jet. I'm not even looking at the jet Don't look at me. Don't look at me. I have no aura right now",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.565,
+ "action_parts": {
+  "audio": 0.12,
+  "motion": 1.0,
+  "talk": 0.76,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-15T11:26:06Z"
+}

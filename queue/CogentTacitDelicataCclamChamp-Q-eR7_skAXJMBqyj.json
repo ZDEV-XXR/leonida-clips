@@ -1,0 +1,33 @@
+{
+ "id": "CogentTacitDelicataCclamChamp-Q-eR7_skAXJMBqyj",
+ "streamer": "TheBurntPeanut",
+ "login": "theburntpeanut",
+ "title": "GTA 6 | BUNGULATION EDITION | IM IN NEW ZEALAND | #BUNGULATE",
+ "views": 53,
+ "created_at": "2026-12-14T04:15:30Z",
+ "duration": 45.2,
+ "clip_url": "https://www.twitch.tv/theburntpeanut/clip/CogentTacitDelicataCclamChamp-Q-eR7_skAXJMBqyj",
+ "platform": "twitch",
+ "credit": "twitch.tv/theburntpeanut",
+ "layout": "cam",
+ "transcript": "Like we even a needle through thread boys takes a professional takes a professional not just anybody can do something like that not just anybody can do this out like that boys it's like it whoa jump up boys jump out that's really the in the maverick jump out that's really the in the map you spew your car is that too",
+ "score": 0.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title"
+ },
+ "kept": 45.27,
+ "action": 0.443,
+ "action_parts": {
+  "audio": 0.32,
+  "motion": 1.0,
+  "talk": 0.18,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-15T11:26:06Z"
+}

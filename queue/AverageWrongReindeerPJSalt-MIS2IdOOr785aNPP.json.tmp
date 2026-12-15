@@ -1,0 +1,25 @@
+{
+ "id": "AverageWrongReindeerPJSalt-MIS2IdOOr785aNPP",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "LETSGO COCAINE",
+ "views": 33,
+ "created_at": "2026-12-15T02:13:19Z",
+ "duration": 15.8,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/AverageWrongReindeerPJSalt-MIS2IdOOr785aNPP",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "Take one of those crack one of them zombies. Oh shit cocaine. Let's go Nice",
+ "score": 1.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 15.83,
+ "action": 
