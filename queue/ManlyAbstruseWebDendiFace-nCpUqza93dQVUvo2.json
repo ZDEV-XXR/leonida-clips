@@ -1,0 +1,33 @@
+{
+ "id": "ManlyAbstruseWebDendiFace-nCpUqza93dQVUvo2",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "Hasan unlocks Kei car GTA VI",
+ "views": 28,
+ "created_at": "2026-12-15T02:07:40Z",
+ "duration": 21.8,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/ManlyAbstruseWebDendiFace-nCpUqza93dQVUvo2",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "I'm so bad, dude It's crazy how bad I am Get a bike. Can you even use a bike in these race? What is happening? Bro my car is so tough",
+ "score": 0.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.546,
+ "action_parts": {
+  "audio": 0.14,
+  "motion": 1.0,
+  "talk": 0.69,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-16T05:56:06Z"
+}
