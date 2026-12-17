@@ -1,0 +1,33 @@
+{
+ "id": "InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "jk",
+ "views": 28,
+ "created_at": "2026-12-17T01:26:42Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/InexpensiveObedientAlmondRlyTho-FgRO8iG03GVxv0UO",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "In a battlefield you always have to be your mom always is it had to be intact in a few Always bro and And Chad this is exactly how this dude died, bro People said quality chain, bro. Chad is my quality good, bro. Take it to quality good Come on, bro. See nothing can be changing, bro Nothing cannot change, bro",
+ "score": 0.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 30.02,
+ "action": 0.728,
+ "action_parts": {
+  "audio": 0.43,
+  "motion": 1.0,
+  "talk": 0.88,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-17T23:38:00Z"
+}
