@@ -1,0 +1,33 @@
+{
+ "id": "NiceReliableWolfAllenHuhu-QozKE-MOUj9NZIxG",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "wasted",
+ "views": 25,
+ "created_at": "2026-12-18T03:36:25Z",
+ "duration": 47.6,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/NiceReliableWolfAllenHuhu-QozKE-MOUj9NZIxG",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "Yes, don't be mad at me, but I had a party last night. Why would I be mad? Well, me and some friends were smart in some way. Oh shit. All right, and then Brittany was all wired up on Coke and accidentally smashed into mom's urn. Okay, and then Katie slipped on mom's. That's all I can do with you. He's not even his life. What do you want me to do? Fucking live react to him? I'm not gonna do that. Life's a beach coffee mug from Wonder Well. What if I live react to the evening out? What? Get out of my house. My dad. That mug was a one of a kind handcrafted souvenir for Wonder Well artists feel like you're dead to me. Shop price list up.",
+ "score": 0.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "upper"
+ },
+ "kept": 47.58,
+ "action": 0.768,
+ "action_parts": {
+  "audio": 0.44,
+  "motion": 0.61,
+  "talk": 0.97,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-18T23:42:11Z"
+}
