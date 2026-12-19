@@ -1,0 +1,33 @@
+{
+ "id": "BreakableBoldDolphinSeemsGood-PDvUmH04YYcS7e9-",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "Just driving around",
+ "views": 27,
+ "created_at": "2026-12-19T07:53:26Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/BreakableBoldDolphinSeemsGood-PDvUmH04YYcS7e9-",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "No above ground pools for you. Why can't I push into this fucking thing?",
+ "score": 1.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "upper"
+ },
+ "kept": 20.0,
+ "action": 0.456,
+ "action_parts": {
+  "audio": 0.33,
+  "motion": 1.0,
+  "talk": 0.21,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-19T21:16:31Z"
+}

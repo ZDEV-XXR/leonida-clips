@@ -1,0 +1,33 @@
+{
+ "id": "KnottyFuriousBurritoTTours-BLki4OY1IHQfLhfj",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "#Ishowspeed GTA6 Collecting Brian's Rent part1",
+ "views": 26,
+ "created_at": "2026-12-19T01:58:57Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/KnottyFuriousBurritoTTours-BLki4OY1IHQfLhfj",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "Today I said that okay, so how you want me to play this however? You like I want my cut and I want him out of there I covered him for long enough Hey, bro, my mortise I need a lot. I'm pulling on either welcome welcome talk to the clerk Hey, how you doing? Brian send me over here for the run. Yeah, don't have it dude Okay When what do you mean don't have it? I don't know dude. I didn't make any money this month or someone stole it from me Make it up. It's just a bullshit social construct anyways My guy point is fuck Brian. He ain't putting in the work like mwah Bro, give me the fucking bro All right, it can be Brian's red or a kick your ass and turn this place",
+ "score": 0.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "title"
+ },
+ "kept": 60.02,
+ "action": 0.747,
+ "action_parts": {
+  "audio": 0.83,
+  "motion": 0.38,
+  "talk": 0.91,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-19T21:16:31Z"
+}
