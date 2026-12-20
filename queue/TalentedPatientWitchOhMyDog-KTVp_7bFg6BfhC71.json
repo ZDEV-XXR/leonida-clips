@@ -1,0 +1,33 @@
+{
+ "id": "TalentedPatientWitchOhMyDog-KTVp_7bFg6BfhC71",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "w",
+ "views": 26,
+ "created_at": "2026-12-19T14:42:46Z",
+ "duration": 34.3,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/TalentedPatientWitchOhMyDog-KTVp_7bFg6BfhC71",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "full",
+ "transcript": "I'll be back with something special I'll be I'll be I'll be yeah I'll be back with a what I with announcing so you guys have be very excited it's gonna be a cool announcement and I'm about to be perfect",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper"
+ },
+ "kept": 32.0,
+ "action": 0.57,
+ "action_parts": {
+  "audio": 0.96,
+  "motion": 0.33,
+  "talk": 0.29,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-20T20:03:48Z"
+}
