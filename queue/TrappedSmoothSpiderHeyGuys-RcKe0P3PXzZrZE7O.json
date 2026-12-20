@@ -1,0 +1,33 @@
+{
+ "id": "TrappedSmoothSpiderHeyGuys-RcKe0P3PXzZrZE7O",
+ "streamer": "HasanAbi",
+ "login": "hasanabi",
+ "title": "Fatherhood",
+ "views": 29,
+ "created_at": "2026-12-19T11:01:39Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/hasanabi/clip/TrappedSmoothSpiderHeyGuys-RcKe0P3PXzZrZE7O",
+ "platform": "twitch",
+ "credit": "twitch.tv/hasanabi",
+ "layout": "cam",
+ "transcript": "I'm a father, bro. I'm gonna give him a good life. I'm the father that stepped up, bro It's real that's real though. That's real. That's who I am. That's why I didn't fuck me. I need this list That's why that's why I didn't fuck many Lucia Okay, it's the same run",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 23.0,
+ "action": 0.643,
+ "action_parts": {
+  "audio": 0.19,
+  "motion": 1.0,
+  "talk": 0.91,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-20T14:31:44Z"
+}
