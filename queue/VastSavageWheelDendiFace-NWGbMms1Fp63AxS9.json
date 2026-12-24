@@ -1,0 +1,33 @@
+{
+ "id": "VastSavageWheelDendiFace-NWGbMms1Fp63AxS9",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "Caseoh does a backflip",
+ "views": 32,
+ "created_at": "2026-12-23T13:28:02Z",
+ "duration": 47.4,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/VastSavageWheelDendiFace-NWGbMms1Fp63AxS9",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "full",
+ "transcript": "Jason, how did you not get more air than that dude?",
+ "score": 0.6,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title"
+ },
+ "kept": 23.0,
+ "action": 0.714,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.18,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-24T13:51:03Z"
+}
