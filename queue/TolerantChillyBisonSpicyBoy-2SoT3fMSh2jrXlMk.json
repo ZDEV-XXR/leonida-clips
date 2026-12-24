@@ -1,0 +1,43 @@
+{
+ "id": "TolerantChillyBisonSpicyBoy-2SoT3fMSh2jrXlMk",
+ "streamer": "yourragegaming",
+ "login": "yourragegaming",
+ "title": "Rage: yrgeNOOO yrgeNOOO yrgeNOOO \u00b7 Grand Theft Auto VI",
+ "views": 96,
+ "created_at": "2026-12-23T12:22:55Z",
+ "duration": 40,
+ "clip_url": "https://www.twitch.tv/yourragegaming/clip/TolerantChillyBisonSpicyBoy-2SoT3fMSh2jrXlMk",
+ "platform": "twitch",
+ "credit": "twitch.tv/yourragegaming",
+ "layout": "cam",
+ "transcript": "Fuck. I don't know if I chose the right option. I don't know if I chose the right option. Can I go back? I thought I was gonna have to hold it or something. I don't want to choose it. Can I go back? I chose to win. Oh, they're gonna shoot me in the ass. They're gonna shoot me in the ass. I chose to have they're gonna shoot me in the butt. They're gonna, they're gonna choose me in the butt. They're gonna shoot me in the butt. You get to the edge of bridge. You'll swim for it. Jump. We'll hold that. Stay calm.",
+ "score": 2.7,
+ "campaign": {
+  "id": "be9b123e-ea47-4305-b6c5-af81f503b247",
+  "name": "YourRAGE $5,000 GTA 6 Pool Campaign (Reach)",
+  "mention": "YourRAGE",
+  "hashtag": "#yourrage",
+  "rules": "YourRAGE must be the main focus playing GTA 6; caption must include #yourrage; never negative about YourRAGE; submit within 30 min of posting",
+  "submit_at": "https://contentrewards.com/c/campaigns/be9b123e-ea47-4305-b6c5-af81f503b247",
+  "pay": "pool $5K split by views, needs 500K total views, 500 views per clip",
+  "cta": "Watch YourRAGE live: twitch.tv/yourragegaming",
+  "ends": "when the pool ends"
+ },
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper"
+ },
+ "kept": 40.0,
+ "action": 0.53,
+ "action_parts": {
+  "audio": 0.61,
+  "motion": 0.24,
+  "talk": 0.36,
+  "bonus": 0.1
+ },
+ "queued_at": "2026-12-24T06:00:37Z"
+}
