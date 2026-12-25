@@ -1,0 +1,33 @@
+{
+ "id": "HelplessSpookyCrabTwitchRPG-uZbtoSEPzwxV7r5_",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "HAAHA",
+ "views": 25,
+ "created_at": "2026-12-24T02:10:45Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/HelplessSpookyCrabTwitchRPG-uZbtoSEPzwxV7r5_",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "cam",
+ "transcript": "a little bail, Lucy, you don't have to cut him off. First of all, it's golf course. I think he's headed in the town. Shit, on my way. Wait, wait, wait. Quit your towels in a ruckus. This is wet concrete, oh my god. No way. You're kidding.",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "smart",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title"
+ },
+ "kept": 23.0,
+ "action": 0.7,
+ "action_parts": {
+  "audio": 0.36,
+  "motion": 1.0,
+  "talk": 0.88,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-25T06:01:00Z"
+}
