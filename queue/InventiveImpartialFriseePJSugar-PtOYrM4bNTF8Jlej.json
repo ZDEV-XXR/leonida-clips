@@ -1,0 +1,33 @@
+{
+ "id": "InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "Speed spots his lookalike in GTA 6",
+ "views": 30,
+ "created_at": "2026-12-27T08:22:28Z",
+ "duration": 22.1,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "See how saying this person look like me? Y 'all saying this person look like me? Like stop playing with me, bro. It's too early in the morning for y 'all to be playing, bro.",
+ "score": 0.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 22.1,
+ "action": 0.84,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.96,
+  "talk": 0.57,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T23:51:19Z"
+}
