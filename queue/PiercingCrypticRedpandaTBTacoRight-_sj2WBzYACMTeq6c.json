@@ -1,0 +1,33 @@
+{
+ "id": "PiercingCrypticRedpandaTBTacoRight-_sj2WBzYACMTeq6c",
+ "streamer": "Jynxzi",
+ "login": "jynxzi",
+ "title": "look where ur going",
+ "views": 37,
+ "created_at": "2026-12-26T03:27:00Z",
+ "duration": 11.8,
+ "clip_url": "https://www.twitch.tv/jynxzi/clip/PiercingCrypticRedpandaTBTacoRight-_sj2WBzYACMTeq6c",
+ "platform": "twitch",
+ "credit": "twitch.tv/jynxzi",
+ "layout": "cam",
+ "transcript": "What progress are you at I think like around 30 % oh my god",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "streamer",
+  "hook_case": "title"
+ },
+ "kept": 11.8,
+ "action": 0.427,
+ "action_parts": {
+  "audio": 0.17,
+  "motion": 0.88,
+  "talk": 0.4,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T13:13:44Z"
+}
