@@ -1,0 +1,33 @@
+{
+ "id": "InnocentVibrantMageLeeroyJenkins-c1cBvzYfcQyYoqWn",
+ "streamer": "caseoh_",
+ "login": "caseoh_",
+ "title": "MESS THEM BOTH",
+ "views": 29,
+ "created_at": "2026-12-26T03:01:47Z",
+ "duration": 42.4,
+ "clip_url": "https://www.twitch.tv/caseoh_/clip/InnocentVibrantMageLeeroyJenkins-c1cBvzYfcQyYoqWn",
+ "platform": "twitch",
+ "credit": "twitch.tv/caseoh_",
+ "layout": "cam",
+ "transcript": "Yep, we're here. So, Bob, y 'all, this is for people that's weird as fuck. Just say, it's the same thing. You just don't have to ask them about that ride. Dude, the choppers are difficult to drop. Chad, I swear they are, Bob.",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "smart",
+  "cap_size": 72,
+  "cap_pos": "low",
+  "hook_style": "question",
+  "hook_case": "upper"
+ },
+ "kept": 28.75,
+ "action": 0.393,
+ "action_parts": {
+  "audio": 0.23,
+  "motion": 0.75,
+  "talk": 0.32,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T05:42:33Z"
+}
