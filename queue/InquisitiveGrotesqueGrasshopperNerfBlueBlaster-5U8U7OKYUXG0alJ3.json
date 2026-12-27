@@ -1,0 +1,33 @@
+{
+ "id": "InquisitiveGrotesqueGrasshopperNerfBlueBlaster-5U8U7OKYUXG0alJ3",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "y",
+ "views": 27,
+ "created_at": "2026-12-26T17:24:52Z",
+ "duration": 30,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/InquisitiveGrotesqueGrasshopperNerfBlueBlaster-5U8U7OKYUXG0alJ3",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "How do I use one of the Lambo's? I don't know. Where do I go? Bro, this house too big. Oh, call my vehicle. No, no, no, no, no. There are other vehicles. There's other vehicles.",
+ "score": 0.5,
+ "campaign": null,
+ "genes": {
+  "max_len": 30,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 30.02,
+ "action": 0.748,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 1.0,
+  "talk": 0.28,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T18:52:21Z"
+}

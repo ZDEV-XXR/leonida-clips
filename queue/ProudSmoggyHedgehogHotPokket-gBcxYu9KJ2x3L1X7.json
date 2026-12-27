@@ -1,0 +1,33 @@
+{
+ "id": "ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7",
+ "streamer": "ohnePixel",
+ "login": "ohnepixel",
+ "title": "jumpscare",
+ "views": 26,
+ "created_at": "2026-12-26T16:29:00Z",
+ "duration": 19,
+ "clip_url": "https://www.twitch.tv/ohnepixel/clip/ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7",
+ "platform": "twitch",
+ "credit": "twitch.tv/ohnepixel",
+ "layout": "cam",
+ "transcript": "yes shit I was gone what what did I just see huh",
+ "score": 0.4,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 19.05,
+ "action": 0.601,
+ "action_parts": {
+  "audio": 0.99,
+  "motion": 0.36,
+  "talk": 0.32,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-27T18:52:21Z"
+}
