@@ -1,0 +1,25 @@
+{
+ "id": "DeadImpartialLapwingPeoplesChamp-6fYfjew-Y0atwp_G",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "1",
+ "views": 36,
+ "created_at": "2026-12-27T07:16:41Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/DeadImpartialLapwingPeoplesChamp-6fYfjew-Y0atwp_G",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "Wait chat. This is very smart of me. I'm like a level five CPD officer. Go order up. Is that alligator skin? These guys are cruel. These motherfuckers are cruel You guys are cruel. It's all well. You're a cruel mother. Oh, yeah, I'm here",
+ "score": 0.7,
+ "campaign": null,
+ "genes": {
+  "max_len": 60,
+  "trim": "none",
+  "cap_size": 72,
+  "cap_pos": "mid",
+  "hook_style": "question",
+  "hook_case": "upper"
+ },
+ "kept": 60.01,
+ "action": 

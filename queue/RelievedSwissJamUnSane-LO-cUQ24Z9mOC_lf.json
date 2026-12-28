@@ -1,0 +1,43 @@
+{
+ "id": "RelievedSwissJamUnSane-LO-cUQ24Z9mOC_lf",
+ "streamer": "KaiCenat",
+ "login": "kaicenat",
+ "title": "hi",
+ "views": 32,
+ "created_at": "2026-12-27T09:39:13Z",
+ "duration": 60,
+ "clip_url": "https://www.twitch.tv/kaicenat/clip/RelievedSwissJamUnSane-LO-cUQ24Z9mOC_lf",
+ "platform": "twitch",
+ "credit": "twitch.tv/kaicenat",
+ "layout": "full",
+ "transcript": "No more trouble. No more Albanians. Gigi's back in business. You hear that? That is back. You bitches Hey, what the fuck feet off feet off Well",
+ "score": 0.7,
+ "campaign": {
+  "id": "clippedshipped-kai-gta6",
+  "name": "Kai Cenat $10,000 GTA 6 Pool (Clipped & Shipped)",
+  "mention": "Kai Cenat",
+  "hashtag": "#KaiCenat",
+  "rules": "Kai Cenat must be the primary focus in the actual edit; caption or overlay must name Kai Cenat; #KaiCenat required; never negative or hate-farm; no logos; no reposts/collab posts; marathon footage from Nov 18 on",
+  "submit_at": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "pay": "pool $10K split by views; each clip needs 1K views; needs 750K total views",
+  "cta": "Watch Kai Cenat live: twitch.tv/kaicenat",
+  "ends": "when the marathon ends"
+ },
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 20.0,
+ "action": 0.423,
+ "action_parts": {
+  "audio": 0.4,
+  "motion": 0.63,
+  "talk": 0.3,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-28T06:30:14Z"
+}
