@@ -1,0 +1,33 @@
+{
+ "id": "FurryGoodAsparagusJebaited-9Tdl35kJVKb7eoR5",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "gta",
+ "views": 41,
+ "created_at": "2026-12-28T13:09:06Z",
+ "duration": 51.4,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/FurryGoodAsparagusJebaited-9Tdl35kJVKb7eoR5",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "cam",
+ "transcript": "You forgot I'll sit down to Keylento and just fuss me out. You look like I might be wearing too much, but how many seconds? Oh, forget her. Don't... That's what's going on in the water!",
+ "score": 0.8,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "reaction",
+  "hook_case": "title"
+ },
+ "kept": 39.75,
+ "action": 0.529,
+ "action_parts": {
+  "audio": 0.38,
+  "motion": 1.0,
+  "talk": 0.36,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-29T12:30:13Z"
+}
