@@ -1,0 +1,33 @@
+{
+ "id": "DarlingEncouragingPlumberKAPOW-xvNqQeYEjMbxGFsk",
+ "streamer": "IShowSpeed",
+ "login": "ishowspeed",
+ "title": "speed playing gta 6",
+ "views": 39,
+ "created_at": "2026-12-29T07:54:26Z",
+ "duration": 10,
+ "clip_url": "https://www.twitch.tv/ishowspeed/clip/DarlingEncouragingPlumberKAPOW-xvNqQeYEjMbxGFsk",
+ "platform": "twitch",
+ "credit": "twitch.tv/ishowspeed",
+ "layout": "full",
+ "transcript": "",
+ "score": 0.9,
+ "campaign": null,
+ "genes": {
+  "max_len": 20,
+  "trim": "none",
+  "cap_size": 96,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "title"
+ },
+ "kept": 10.01,
+ "action": 0.415,
+ "action_parts": {
+  "audio": 1.0,
+  "motion": 0.06,
+  "talk": 0.0,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-30T02:41:40Z"
+}
