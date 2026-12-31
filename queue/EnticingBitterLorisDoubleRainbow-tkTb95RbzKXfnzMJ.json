@@ -1,0 +1,33 @@
+{
+ "id": "EnticingBitterLorisDoubleRainbow-tkTb95RbzKXfnzMJ",
+ "streamer": "Ludwig",
+ "login": "ludwig",
+ "title": "dog",
+ "views": 46,
+ "created_at": "2026-12-31T07:53:00Z",
+ "duration": 39.6,
+ "clip_url": "https://www.twitch.tv/ludwig/clip/EnticingBitterLorisDoubleRainbow-tkTb95RbzKXfnzMJ",
+ "platform": "twitch",
+ "credit": "twitch.tv/ludwig",
+ "layout": "full",
+ "transcript": "They gave me off the fucking car. I'm done being your step -by. I don't want to drive anymore I'm taking public transport. Oh my god. I'm done. I'm done, bro I'm done with this fucking mission. I'm not drunk, bro. I'm just bad. I'm just bad, man I wish I were drunk. I wish I were high. I wish I were fucked up in some kind of ways that couldn't be measured by man I'm a sober dog shit driver That's it. That's the tough pill to fucking swallow, man",
+ "score": 2.3,
+ "campaign": null,
+ "genes": {
+  "max_len": 45,
+  "trim": "smart",
+  "cap_size": 84,
+  "cap_pos": "mid",
+  "hook_style": "stakes",
+  "hook_case": "upper"
+ },
+ "kept": 32.25,
+ "action": 0.507,
+ "action_parts": {
+  "audio": 0.16,
+  "motion": 0.73,
+  "talk": 0.74,
+  "bonus": 0
+ },
+ "queued_at": "2026-12-31T17:54:02Z"
+}
